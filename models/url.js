@@ -19,10 +19,14 @@ const urlSchema = new mongoose.Schema({
     createdAt: {
         type: Date,
         default: Date.now
+    },
+    expiresAt: {
+        type: Date,
+        default: null
     }
 
 
 });
 
-const url = Mongoose.model("url", urlSchema);
-export default url;
+const Url = mongoose.model("url", urlSchema);
+export default Url;
