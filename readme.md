@@ -1,5 +1,9 @@
 # Progress
 
+## Completion Status
+- Completed: 17/41 tasks
+- Progress: 41%
+
 ## Level 1 — Core functionality
 - [x] Create short URL — POST /api/urls
 - [x] Generate random short code
@@ -17,9 +21,9 @@
 - [x] Add database-level unique constraint
 - [x] Better error handling
 - [x] Add request validation
-- [ ] Add URL expiration
-- [ ] Delete a shortened URL
-- [ ] Update a shortened URL
+- [x] Add URL expiration
+- [x] Delete a shortened URL
+- [x] Update a shortened URL
 
 ## Level 3 — Authentication
 - [ ] Register
